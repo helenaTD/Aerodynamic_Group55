@@ -1,0 +1,81 @@
+M = 0.20
+
+Ma  =    0.2000    alpha =  2.4160 deg.\
+Re  =   1.000e6    Ncrit =    9.00
+
+CL  =   0.40000     CD  =  0.010760    CM  =  -0.03270 L/D =    37.175
+
+CD breakdown\
+viscous ,wave    :  CDv =  0.010760    CDw =  0.000000\
+friction,pressure:  CDf =  0.008662    CDp =  0.002098
+
+Gamma =  0.2000    Sigma =  0.0098    at x,y =   0.26069  -0.00038\
+Doubx =  0.0904    Douby = -0.0140
+
+dCL/da =  0.1117    dCD/da =  0.000224    dCM/da =  0.00043\
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
+
+M = 0.30
+
+Ma  =    0.3000    alpha =  2.3290 deg.\
+Re  =   1.000e6    Ncrit =    9.00
+
+CL  =   0.40000     CD  =  0.010789    CM  =  -0.03326 L/D =    37.073
+
+CD breakdown\
+viscous ,wave    :  CDv =  0.010789    CDw =  0.000000\
+friction,pressure:  CDf =  0.008619    CDp =  0.002170
+
+Gamma =  0.2000    Sigma =  0.0101    at x,y =   0.26069  -0.00038\
+Doubx =  0.0956    Douby = -0.0146
+
+dCL/da =  0.1147    dCD/da =  0.000230    dCM/da =  0.00055\
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
+
+M = 0.40
+
+M = 0.50
+
+M = 0.60
+
+Ma  =    0.6000    alpha =  1.7830 deg.\
+Re  =   1.000e6    Ncrit =    9.00
+
+CL  =   0.40000     CD  =  0.011123    CM  =  -0.03690 L/D =    35.963
+
+CD breakdown\
+viscous ,wave    :  CDv =  0.011123    CDw =  0.000000\
+friction,pressure:  CDf =  0.008365    CDp =  0.002758
+
+Gamma =  0.2002    Sigma =  0.0131    at x,y =   0.26069  -0.00038\
+Doubx =  0.1412    Douby = -0.0190
+
+dCL/da =  0.1388    dCD/da =  0.000319    dCM/da =  0.00191\
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
+
+M = 0.75
+
+Ma  =    0.7500    alpha =  1.0837 deg.\
+Re  =   1.000e6    Ncrit =    9.00
+
+CL  =   0.40000     CD  =  0.014259    CM  =  -0.04507 L/D =    28.052
+
+CD breakdown\
+viscous ,wave    :  CDv =  0.012294    CDw =  0.001966\
+friction,pressure:  CDf =  0.007842    CDp =  0.006417
+
+Gamma =  0.2003    Sigma =  0.0203    at x,y =   0.26069  -0.00038\
+Doubx =  0.2394    Douby = -0.0286
+
+dCL/da =  0.1924    dCD/da =  0.007026    dCM/da = -0.00340\
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
+
+M = 0.80
