@@ -8,7 +8,7 @@ Cp_min = {}
 
 Machs = ["020", "030", "060"]
 for Mach in Machs:
-    path = r"Aerodynamic_Group55/Part_2/data/n1611_M" + Mach + ".txt"
+    path = r"Aerodynamic_Group55/Part_2/data/rae_M" + Mach + ".txt"
     rows = []
     with open(path) as f:
         for line in f:
@@ -38,12 +38,12 @@ cp_star = 2 / (gamma * M**2) * (((2 + (gamma - 1) * M**2) / (gamma + 1))**(gamma
 #critical Mach
 M_crit_pg ={}
 for Mach in Machs:
-    M_crit_pg[Mach] = M[np.where(np.abs(Cp_min[Mach]-cp_star)<0.001)]
+    M_crit_pg[Mach] = M[np.where(np.abs(Cp_pg[Mach]-cp_star)<0.001)]
     print(Mach, ":", M_crit_pg[Mach])
 
 plt.figure()
 for Mach in Machs:
-    plt.plot(M, Cp_pg[Mach], label="Cp,min Prandtl-Glauert. Mach:" + Mach)
+    plt.plot(M, Cp_pg[Mach], label="Cp Prandtl-Glauert. Mach:" + Mach)
     plt.axvline(M_crit_pg[Mach], linestyle=':', label=f"M_crit = {M_crit_pg[Mach][0]:.3f}")
 plt.plot(M, cp_star, 'k--', label="Cp_crit (sonic)")
 plt.xlabel("Freestream Mach number M")
