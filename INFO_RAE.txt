@@ -143,19 +143,3 @@ Ma  =    0.8000    alpha =  2.3572 deg.
  top Xtr =  0.0500  bot Xtr =   0.0500
 
 
-Ma  =    0.8500    alpha =  4.9337 deg.
- Re  =   1.000e6    Ncrit =    9.00
-
- CL  =   0.40000     CD  =  0.074957    CM  =  -0.03462 L/D =     5.336
-
-  CD breakdown
- viscous ,wave    :  CDv =  0.052528    CDw =  0.022430
- friction,pressure:  CDf =  0.006304    CDp =  0.068654
-
- Gamma =  0.2018    Sigma =  0.1598    at x,y =   0.26513  -0.00813
- Doubx =  0.5831    Douby = -0.0548
-
- dCL/da =  0.1565    dCD/da =  0.005908    dCM/da = -0.03691
- dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
-
- top Xtr =  0.0500  bot Xtr =   0.0500

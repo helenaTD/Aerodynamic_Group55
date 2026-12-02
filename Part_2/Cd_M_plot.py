@@ -12,7 +12,7 @@ for path, store in [(rae_info, rae), (n1611_info, n1611)]:
     Mach, Cd, Cdw = [], [], []
     with open(path) as f:
         for line in f:
-            parts = line.split()
+            parts = line.replace("\\", "").split()
             if not parts:
                 continue
             if parts[0] == "Ma":                
@@ -24,7 +24,7 @@ for path, store in [(rae_info, rae), (n1611_info, n1611)]:
     order = np.argsort(Mach)                     
     store["M"] = np.array(Mach)[order]
     store["CD"] = np.array(Cd)[order]
-    store["CDw"] = np.array(Cdw)[order]
+    #store["CDw"] = np.array(Cdw)[order]
 
 
 
