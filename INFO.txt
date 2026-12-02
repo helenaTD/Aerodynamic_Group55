@@ -1,5 +1,4 @@
 M = 0.20
-
 Ma  =    0.2000    alpha =  2.4160 deg.\
 Re  =   1.000e6    Ncrit =    9.00
 
@@ -18,7 +17,6 @@ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
 top Xtr =  0.0500  bot Xtr =   0.0500
 
 M = 0.30
-
 Ma  =    0.3000    alpha =  2.3290 deg.\
 Re  =   1.000e6    Ncrit =    9.00
 
@@ -37,11 +35,42 @@ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
 top Xtr =  0.0500  bot Xtr =   0.0500
 
 M = 0.40
+Ma  =    0.4000    alpha =  2.2011 deg.
+Re  =   1.000e6    Ncrit =    9.00
+
+CL  =   0.40000     CD  =  0.010843    CM  =  -0.03410 L/D =    36.891
+
+CD breakdown
+viscous ,wave    :  CDv =  0.010843    CDw =  0.000000
+friction,pressure:  CDf =  0.008558    CDp =  0.002285
+
+Gamma =  0.2001    Sigma =  0.0107    at x,y =   0.26069  -0.00038
+Doubx =  0.1040    Douby = -0.0155
+
+dCL/da =  0.1194    dCD/da =  0.000244    dCM/da =  0.00075
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
 
 M = 0.50
+Ma  =    0.5000    alpha =  2.0247 deg.
+Re  =   1.000e6    Ncrit =    9.00
+
+CL  =   0.40000     CD  =  0.010939    CM  =  -0.03528 L/D =    36.565
+
+CD breakdown
+viscous ,wave    :  CDv =  0.010939    CDw =  0.000000
+friction,pressure:  CDf =  0.008476    CDp =  0.002463
+
+Gamma =  0.2001    Sigma =  0.0117    at x,y =   0.26069  -0.00038
+Doubx =  0.1177    Douby = -0.0169
+
+dCL/da =  0.1268    dCD/da =  0.000268    dCM/da =  0.00113
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
 
 M = 0.60
-
 Ma  =    0.6000    alpha =  1.7830 deg.\
 Re  =   1.000e6    Ncrit =    9.00
 
@@ -59,8 +88,25 @@ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
 
 top Xtr =  0.0500  bot Xtr =   0.0500
 
-M = 0.75
+M = 0.70
+Ma  =    0.7000    alpha =  1.4237 deg.
+Re  =   1.000e6    Ncrit =    9.00
 
+CL  =   0.40000     CD  =  0.011503    CM  =  -0.03893 L/D =    34.775
+
+CD breakdown
+viscous ,wave    :  CDv =  0.011503    CDw =  0.000000
+friction,pressure:  CDf =  0.008184    CDp =  0.003319
+
+Gamma =  0.2002    Sigma =  0.0156    at x,y =   0.26069  -0.00038
+Doubx =  0.1878    Douby = -0.0222
+
+dCL/da =  0.1638    dCD/da =  0.000465    dCM/da =  0.00467
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
+
+M = 0.75
 Ma  =    0.7500    alpha =  1.0837 deg.\
 Re  =   1.000e6    Ncrit =    9.00
 
@@ -79,3 +125,19 @@ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
 top Xtr =  0.0500  bot Xtr =   0.0500
 
 M = 0.80
+Ma  =    0.8000    alpha =  2.6856 deg.
+Re  =   1.000e6    Ncrit =    9.00
+
+CL  =   0.40000     CD  =  0.040852    CM  =  -0.04225 L/D =     9.791
+
+CD breakdown
+viscous ,wave    :  CDv =  0.030126    CDw =  0.010726
+friction,pressure:  CDf =  0.006963    CDp =  0.033889
+
+Gamma =  0.2016    Sigma =  0.0609    at x,y =   0.26069  -0.00038
+Doubx =  0.3531    Douby = -0.0346
+
+dCL/da =  0.0466    dCD/da =  0.009901    dCM/da =  0.00751
+dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+top Xtr =  0.0500  bot Xtr =   0.0500
