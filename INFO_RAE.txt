@@ -1,0 +1,143 @@
+Ma  =    0.2000    alpha =  1.9340 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.010707    CM  =  -0.05916 L/D =    37.359
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.010707    CDw =  0.000000
+ friction,pressure:  CDf =  0.008488    CDp =  0.002219
+
+ Gamma =  0.1998    Sigma =  0.0120    at x,y =   0.26513  -0.00813
+ Doubx =  0.0952    Douby = -0.0267
+
+ dCL/da =  0.1125    dCD/da =  0.000221    dCM/da = -0.00038
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
+
+
+  Ma  =    0.3000    alpha =  1.8590 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.010745    CM  =  -0.06015 L/D =    37.226
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.010745    CDw =  0.000000
+ friction,pressure:  CDf =  0.008442    CDp =  0.002303
+
+ Gamma =  0.1998    Sigma =  0.0124    at x,y =   0.26513  -0.00813
+ Doubx =  0.1003    Douby = -0.0278
+
+ dCL/da =  0.1156    dCD/da =  0.000227    dCM/da = -0.00033
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
+
+
+ Ma  =    0.4000    alpha =  1.7508 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.010813    CM  =  -0.06165 L/D =    36.992
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.010813    CDw =  0.000000
+ friction,pressure:  CDf =  0.008376    CDp =  0.002437
+
+ Gamma =  0.1999    Sigma =  0.0131    at x,y =   0.26513  -0.00813
+ Doubx =  0.1088    Douby = -0.0295
+
+ dCL/da =  0.1204    dCD/da =  0.000239    dCM/da = -0.00024
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
+
+
+ Ma  =    0.5000    alpha =  1.6053 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.010937    CM  =  -0.06379 L/D =    36.572
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.010937    CDw =  0.000000
+ friction,pressure:  CDf =  0.008286    CDp =  0.002651
+
+ Gamma =  0.1999    Sigma =  0.0142    at x,y =   0.26513  -0.00813
+ Doubx =  0.1226    Douby = -0.0322
+
+ dCL/da =  0.1277    dCD/da =  0.000259    dCM/da = -0.00009
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
+
+
+Ma  =    0.6000    alpha =  1.4158 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.011177    CM  =  -0.06683 L/D =    35.787
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.011177    CDw =  0.000000
+ friction,pressure:  CDf =  0.008161    CDp =  0.003016
+
+ Gamma =  0.2000    Sigma =  0.0160    at x,y =   0.26513  -0.00813
+ Doubx =  0.1464    Douby = -0.0364
+
+ dCL/da =  0.1394    dCD/da =  0.000303    dCM/da =  0.00020
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
+
+
+
+ Ma  =    0.7000    alpha =  1.1652 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.011715    CM  =  -0.07139 L/D =    34.146
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.011715    CDw =  0.000000
+ friction,pressure:  CDf =  0.007956    CDp =  0.003759
+
+ Gamma =  0.2001    Sigma =  0.0193    at x,y =   0.26513  -0.00813
+ Doubx =  0.1937    Douby = -0.0433
+
+ dCL/da =  0.1610    dCD/da =  0.000428    dCM/da =  0.00077
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
+
+
+ Ma  =    0.7500    alpha =  0.9546 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.012458    CM  =  -0.07689 L/D =    32.108
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.012351    CDw =  0.000107
+ friction,pressure:  CDf =  0.007703    CDp =  0.004755
+
+ Gamma =  0.2001    Sigma =  0.0226    at x,y =   0.26513  -0.00813
+ Doubx =  0.2422    Douby = -0.0505
+
+ dCL/da =  0.1913    dCD/da =  0.001540    dCM/da = -0.00286
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
+
+
+Ma  =    0.8000    alpha =  2.3572 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.40000     CD  =  0.032786    CM  =  -0.06943 L/D =    12.200
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.026083    CDw =  0.006703
+ friction,pressure:  CDf =  0.006776    CDp =  0.026010
+
+ Gamma =  0.2011    Sigma =  0.0560    at x,y =   0.26513  -0.00813
+ Doubx =  0.3434    Douby = -0.0526
+
+ dCL/da =  0.0892    dCD/da =  0.006878    dCM/da =  0.00180
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ top Xtr =  0.0500  bot Xtr =   0.0500
