@@ -1,0 +1,24 @@
+ Ma  =    0.1500    alpha =  0.0000 deg.
+ Re  =   1.000e6    Ncrit =    9.00
+
+ CL  =   0.71449     CD  =  0.014254    CM  =  -0.11921 L/D =    50.127
+
+  CD breakdown
+ viscous ,wave    :  CDv =  0.014254    CDw =  0.000000
+ friction,pressure:  CDf =  0.009631    CDp =  0.004623
+
+ Gamma =  0.3569    Sigma =  0.0097    at x,y =   0.24457  -0.03327
+ Doubx =  0.0811    Douby = -0.0592
+
+ dCL/da =  0.0971    dCD/da =  0.000711    dCM/da =  0.00292
+ dCL/dM =  0.0000    dCD/dM =  0.000000    dCM/dM =  0.00000
+
+ Element : 1
+   CL  =   0.46468   CDv =  0.009203        Cx = -0.009087    Cy =  0.464677
+   CM  =   0.00272   CDf =  0.007098        Cm = -0.113450 about origin
+ top Xtr =  0.0350  bot Xtr =   0.0350
+
+ Element : 2
+   CL  =   0.24981   CDv =  0.005051        Cx =  0.012885    Cy =  0.249814
+   CM  =  -0.12193   CDf =  0.002533        Cm = -0.184386 about origin
+ top Xtr =  0.6666  bot Xtr =   0.6632
